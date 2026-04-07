@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investhome | Real Estate Off-Market</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-700 tracking-tight">INVEST<span class="text-slate-800">HOME</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#" class="hover:text-blue-600 transition">Inicio</a>
+                    <a href="#about" class="hover:text-blue-600 transition">Nosotros</a>
+                    <a href="#services" class="hover:text-blue-600 transition">Servicios</a>
+                    <a href="#contact" class="hover:text-blue-600 transition">Contacto</a>
+                </div>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">Empezar</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Tu Puerta de Entrada al Real Estate <span class="text-blue-400">Off-Market</span></h1>
+            <p class="text-xl md:text-2xl mb-10 text-slate-200">Encuentra oportunidades exclusivas de inversión en bienes raíces antes que nadie. Propiedades con alto potencial fuera del mercado tradicional.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-xl text-lg font-bold transition">Ver Propiedades</a>
+                <a href="#about" class="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white px-10 py-4 rounded-xl text-lg font-bold transition border border-white/50">Saber Más</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Expertos en Oportunidades <span class="text-blue-600 underline">Exclusivas</span></h2>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">En Investhome nos enfocamos en el mercado "Off-Market". Ayudamos a inversores a localizar, analizar y adquirir propiedades que no están listadas en los portales públicos, asegurando mejores márgenes y menos competencia.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-blue-100 p-3 rounded-full text-blue-600"><i class="fas fa-check"></i></div>
+                            <span class="font-semibold">Acceso a red privada de vendedores</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-blue-100 p-3 rounded-full text-blue-600"><i class="fas fa-check"></i></div>
+                            <span class="font-semibold">Análisis de ROI detallado</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-blue-100 p-3 rounded-full text-blue-600"><i class="fas fa-check"></i></div>
+                            <span class="font-semibold">Asesoría integral en el cierre</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1582408921715-18e7806365c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Property" class="rounded-3xl shadow-2xl">
+                    <div class="absolute -bottom-8 -left-8 bg-blue-600 text-white p-8 rounded-2xl shadow-xl hidden lg:block">
+                        <p class="text-4xl font-bold">+500</p>
+                        <p class="font-medium">Tratos Cerrados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-16">Nuestros Servicios Dinámicos</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-sm card-hover">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Sourcing Off-Market</h3>
+                    <p class="text-slate-600">Localizamos propiedades con problemas financieros o sucesiones antes de que lleguen al mercado.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm card-hover">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Análisis de Inversión</h3>
+                    <p class="text-slate-600">Evaluamos el costo de renovación (rehab) y el valor futuro (ARV) con precisión profesional.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm card-hover">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Gestión de Compra</h3>
+                    <p class="text-slate-600">Te acompañamos en todo el proceso legal y de negociación para asegurar el mejor precio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">¿Listo para invertir?</h2>
+                    <p class="text-slate-400 text-lg mb-8">Únete a nuestra lista exclusiva de inversores y recibe las mejores oportunidades Off-Market directamente en tu correo.</p>
+                    <div class="flex items-center gap-6 text-2xl">
+                        <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <form class="bg-white p-8 rounded-3xl space-y-4 text-slate-900 shadow-2xl">
+                    <input type="text" placeholder="Nombre Completo" class="w-full px-4 py-4 bg-slate-100 rounded-xl focus:outline-blue-600">
+                    <input type="email" placeholder="Email" class="w-full px-4 py-4 bg-slate-100 rounded-xl focus:outline-blue-600">
+                    <textarea placeholder="¿En qué tipo de propiedad estás interesado?" class="w-full px-4 py-4 bg-slate-100 rounded-xl h-32 focus:outline-blue-600"></textarea>
+                    <button class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-lg">Enviar Mensaje</button>
+                </form>
+            </div>
+            <div class="border-t border-slate-800 mt-20 pt-8 text-center text-slate-500">
+                <p>&copy; 2026 Investhome Real Estate. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
